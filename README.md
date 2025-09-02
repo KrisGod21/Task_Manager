@@ -1,16 +1,31 @@
-# task_manager
+# 📋 Flutter Task Manager App
 
-A new Flutter project.
+A simple **Task Manager** built with Flutter for Android/iOS.  
+It uses **Hive** for local storage and **Provider** for state management.  
+Supports adding, editing, deleting, and notifying tasks with due dates.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- Add, edit, delete tasks  
+- Local storage with Hive  
+- State management with Provider  
+- Local notifications (instant reminder on save)  
+- Beautiful UI with cards and empty states  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🖥️ Setup Instructions
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/task_manager.git
+   cd task_manager
+Install dependencies:
+
+flutter pub get
+
+
+Run the app:
+
+flutter run
